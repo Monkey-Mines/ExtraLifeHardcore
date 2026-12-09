@@ -1,0 +1,11 @@
+{
+  "name": "Minecraft Datapack Environment",
+  "image": "https://microsoft.com",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "SPGoding.datapack-language-server"
+      ]
+    }
+  }
+}
