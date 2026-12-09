@@ -1,5 +1,6 @@
 # /trigger DoRevive set 2 runs this function
 gamemode survival @s
+function command_book_give
 
 # Play sound and announce revive in chat
 playsound minecraft:block.beacon.activate master @a ~ ~ ~ 10000 1.0
