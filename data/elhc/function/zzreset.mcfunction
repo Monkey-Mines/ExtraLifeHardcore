@@ -26,6 +26,8 @@ scoreboard objectives remove elhc_book_dono_remove
 scoreboard objectives remove elhc_book_milestones
 scoreboard objectives remove elhc_book_show_bank
 scoreboard objectives remove elhc_book_show_deaths
+scoreboard objectives remove elhc_custom_dono_add_suggest
+scoreboard objectives remove elhc_custom_dono_remove_suggest
 # Incentive Trigger
 scoreboard objectives remove elhc_book_i_give_armor
 scoreboard objectives remove elhc_book_i_give_bed

@@ -48,11 +48,15 @@ scoreboard players enable @a[tag=elhc_deadNow] DoRevive
 # ---------------------------------------
 # ---------- DONATION ACTIONS -----------
 # ---------------------------------------
-# Custom Amount Add
+   # Custom Amount Add
+execute as @a[scores={elhc_custom_dono_add_suggest=1..}] run function slhc:donos/dono_custom_add_suggest
 execute as @a[scores={CustomDonationAdd=1..}] run function elhc:donos/dono_custom_add
+scoreboard players enable @a elhc_custom_dono_add_suggest
 scoreboard players enable @a CustomDonationAdd
-# Custom Amount Subtract
+   # Custom Amount Subtract
+execute as @a[scores={elhc_custom_dono_remove_suggest=1..}] run function slhc:donos/dono_custom_remove_suggest
 execute as @a[scores={CustomDonationSubtract=1..}] run function elhc:donos/dono_custom_remove
+scoreboard players enable @a elhc_custom_dono_remove_suggest
 scoreboard players enable @a CustomDonationSubtract
    # Book Dono Add
 execute as @a[scores={elhc_book_dono_add=1..}] run function elhc:donos/dono_book_add

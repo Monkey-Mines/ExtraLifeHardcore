@@ -25,6 +25,8 @@ scoreboard objectives add elhc_book_dono_remove trigger
 scoreboard objectives add elhc_book_milestones trigger
 scoreboard objectives add elhc_book_show_bank trigger
 scoreboard objectives add elhc_book_show_deaths trigger
+scoreboard objectives add elhc_custom_dono_add_suggest trigger
+scoreboard objectives add elhc_custom_dono_remove_suggest trigger
 
 # Incentive Triggers
 scoreboard objectives add elhc_book_i_give_armor trigger
