@@ -1,0 +1,18 @@
+scoreboard players display name current elhc_total [{"text":"Current Total: ","color":"aqua","bold":true},{"text":"$","bold":false,"color":"red"}]
+scoreboard players display name .Spacer1 elhc_total {"text":"--------------------","color":"gray"}
+scoreboard players display name .Milestone1 elhc_total [{"text":"$1250","bold":true,"color":"yellow"},{"text":" - Ominous Village Raid","color":"aqua","bold":false}]
+scoreboard players display name .Milestone2 elhc_total [{"text":"$1500","bold":true,"color":"yellow"},{"text":" - Adam Guest Stars","color":"aqua","bold":false}]
+scoreboard players display name .Milestone3 elhc_total [{"text":"$1750","bold":true,"color":"yellow"},{"text":" - Ominous Trial Chamber","color":"aqua","bold":false}]
+
+#[{"text":"$500","bold":true,"color":"yellow"},{"text":" - Village Raid","color":"aqua","bold":false}]
+#[{"text":"$750","bold":true,"color":"yellow"},{"text":" - Trial Chamber","color":"aqua","bold":false}]
+#[{"text":"$1000","bold":true,"color":"yellow"},{"text":" - Nether Session","color":"aqua","bold":false}]
+#[{"text":"$1250","bold":true,"color":"yellow"},{"text":" - Ominous Village Raid","color":"aqua","bold":false}]
+#[{"text":"$1500","bold":true,"color":"yellow"},{"text":" - Adam Guest Stars","color":"aqua","bold":false}]
+#[{"text":"$1750","bold":true,"color":"yellow"},{"text":" - Ominous Trial Chamber","color":"aqua","bold":false}]
+#[{"text":"$2000","bold":true,"color":"yellow"},{"text":" - Ocean Monument","color":"aqua","bold":false}]
+#[{"text":"$2500","bold":true,"color":"yellow"},{"text":" - Wither Fight","color":"aqua","bold":false}]
+#[{"text":"$3000","bold":true,"color":"yellow"},{"text":" - Bastion Raid","color":"aqua","bold":false}]
+#[{"text":"$3500","bold":true,"color":"yellow"},{"text":" - Ender Dragon","color":"aqua","bold":false}]
+#[{"text":"$4500","bold":true,"color":"yellow"},{"text":" - Warden","color":"aqua","bold":false}]
+#[{"text":"$5000","bold":true,"color":"yellow"},{"text":" - Mystery Surprise","color":"aqua","bold":false}]
