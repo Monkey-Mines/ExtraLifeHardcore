@@ -12,10 +12,3 @@ tellraw @s {"color":"aqua","italic":false,"text":"Your Command Book has been upd
 scoreboard players reset @s CommandBook
 
 scoreboard players set sidebarTimer elhc_timers 0 
-#Not Working
-# Porkchop for normal folks & Bacon for Dan
-#execute if entity @a run data modify storage elhc:command_book food_word set value "Porkchop"
-#execute if entity @a run data modify storage elhc:command_book food_spacer set value "    ["
-#execute if entity @s[name=WildWest_Dan] run data modify storage elhc:command_book food_word set value "Bacon"
-#execute if entity @s[name=WildWest_Dan] run data modify storage elhc:command_book food_spacer set value "       ["
-#[{"text":"     Food Menu\n----------------\n\n","color":"blue","bold":true},{"text":"      [Carrot]\n","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger elhc_book_i_give_food set 2"}},{"text":"      [Chicken]\n","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger elhc_book_i_give_food set 3"}},{"nbt":"food_spacer","storage":"elhc:command_book","interpret":true,"color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger elhc_book_i_give_food set 4"}},{"nbt":"food_word","storage":"elhc:command_book","interpret":true,"color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger elhc_book_i_give_food set 4"}},{"text":"]\n","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger elhc_book_i_give_food set 4"}},{"text":"       [Steak]","color":"gold","bold":true,"click_event":{"action":"run_command","command":"trigger elhc_book_i_give_food set 5"}}]
