@@ -37,7 +37,7 @@ execute as @a[scores={elhc_death_add=1..}] run scoreboard players reset @s elhc_
    # Remove
 execute as @a[scores={elhc_death_remove=1..}] run scoreboard players operation @s elhc_deathCount -= @s elhc_death_remove
 execute as @a[scores={elhc_death_remove=1..}] run trigger elhc_show_deaths set 1
-execute as @a[scores={elhc_death_remove=1..}] run scoreboard players reset @a elhc_death_remove
+execute as @a[scores={elhc_death_remove=1..}] run scoreboard players reset @s elhc_death_remove
 scoreboard players enable @a elhc_death_add
 scoreboard players enable @a elhc_death_remove
 
@@ -53,24 +53,14 @@ scoreboard players enable @a[tag=elhc_deadNow] DoRevive
 # ---------------------------------------
 # ---------- DONATION ACTIONS -----------
 # ---------------------------------------
-   # Custom Amount Add
-#execute as @a[scores={elhc_custom_dono_add_suggest=1..}] run function slhc:donos/dono_custom_add_suggest
-#execute as @a[scores={CustomDonationAdd=1..}] run function elhc:donos/dono_custom_add
-#scoreboard players enable @a elhc_custom_dono_add_suggest
-#scoreboard players enable @a CustomDonationAdd
-   # Custom Amount Subtract
-#execute as @a[scores={elhc_custom_dono_remove_suggest=1..}] run function slhc:donos/dono_custom_remove_suggest
-#execute as @a[scores={CustomDonationSubtract=1..}] run function elhc:donos/dono_custom_remove
-#scoreboard players enable @a elhc_custom_dono_remove_suggest
-#scoreboard players enable @a CustomDonationSubtract
-   # Book Dono Add
+   # Dono Add
 execute as @a[scores={elhc_dono_add=1..}] run function elhc:donos/dono_add
 scoreboard players enable @a elhc_dono_add
-   # Book Dono Remove
+   # Dono Remove
 execute as @a[scores={elhc_dono_remove=1..}] run scoreboard players operation current elhc_total -= @s elhc_dono_remove
 execute as @a[scores={elhc_dono_remove=1..}] run scoreboard players reset @a elhc_dono_remove
 # Reset 
-scoreboard players reset @a elhc_dono_remove
+scoreboard players reset @s elhc_dono_remove
 scoreboard players enable @a elhc_dono_remove
 
 
@@ -154,15 +144,6 @@ scoreboard players enable @a CommandMenu
 
 execute if entity @a[tag=elhc_deadNow] run data modify storage elhc:ui revive_btn set value '{"text":"Revive Now","color":"green","bold":true}'
 execute unless entity @a[tag=elhc_deadNow] run data modify storage elhc:ui revive_btn set value '{"text":"Revive Now","color":"gray","bold":false}'
-
-# ---------------------------------------
-# ------------ COMMAND BOOK -------------
-# ---------------------------------------
-#execute as @a[scores={CommandBook=1..2}] at @s run function elhc:admin/command_book_give
-#scoreboard players enable @a CommandBook
-# Book Replacer
-#execute as @a if items entity @s container.* written_book[custom_data] run function elhc:admin/command_book_check
-#execute as @a if items entity @s weapon.offhand written_book[custom_data] run function elhc:admin/command_book_check
 
 # Debug
 execute as @a[scores={elhc_zreload=1..}] run reload
