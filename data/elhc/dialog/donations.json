@@ -1,23 +1,37 @@
 {
   "type": "minecraft:multi_action",
-  "title": { "text": "Donations", "color": "aqua"},
+  "title": { "text": "Donations", "color": "aqua" },
   "columns": 2,
   "inputs": [
     {
       "type": "minecraft:text",
-      "key": "amt",
-      "label": { "text": "~~ Whole Numbers Only - No Decimals ~~", "color": "aqua" },
+      "key": "dollars",
+      "label": { "text": "Dollars (Whole Number)", "color": "aqua" },
+      "initial": "0",
       "max_length": 6
+    },
+    {
+      "type": "minecraft:text",
+      "key": "cents",
+      "label": { "text": "Cents (2 Digits: 00-99)", "color": "aqua" },
+      "initial": "00",
+      "max_length": 2
     }
   ],
   "actions": [
     {
-      "label": { "text": "Add Amount", "color": "green"},
-      "action": { "type": "dynamic/run_command", "template": "trigger elhc_dono_add set $(amt)" }
+      "label": { "text": "Add Amount", "color": "green" },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger elhc_dono_add set $(dollars)$(cents)"
+      }
     },
     {
-      "label": { "text": "Subtract Amount", "color": "red"},
-      "action": { "type": "dynamic/run_command", "template": "trigger elhc_dono_remove set $(amt)" }
+      "label": { "text": "Subtract Amount", "color": "red" },
+      "action": {
+        "type": "dynamic/run_command",
+        "template": "trigger elhc_dono_remove set $(dollars)$(cents)"
+      }
     }
   ],
   "exit_action": {

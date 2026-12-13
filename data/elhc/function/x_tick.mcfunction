@@ -57,7 +57,8 @@ scoreboard players enable @a[tag=elhc_deadNow] DoRevive
 execute as @a[scores={elhc_dono_add=1..}] run function elhc:donos/dono_add
 scoreboard players enable @a elhc_dono_add
    # Dono Remove
-execute as @a[scores={elhc_dono_remove=1..}] run scoreboard players operation current elhc_total -= @s elhc_dono_remove
+execute as @a[scores={elhc_dono_remove=1..}] run scoreboard players operation #total_cents elhc_total -= @s elhc_dono_remove
+execute as @a[scores={elhc_dono_remove=1..}] run function elhc:donos/update_display
 execute as @a[scores={elhc_dono_remove=1..}] run scoreboard players reset @a elhc_dono_remove
 # Reset 
 scoreboard players reset @s elhc_dono_remove
