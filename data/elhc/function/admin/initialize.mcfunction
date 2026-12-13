@@ -31,7 +31,4 @@ scoreboard objectives setdisplay sidebar elhc_total
 scoreboard objectives setdisplay list elhc_deathCount
 scoreboard players set @a elhc_deathCount 0
 
-tellraw @s {"color":"aqua","italic":true,"text":"The current total will move to the top of this list once we reach $5 or more. It's a weird limitation of how scoreboards work, nothing I can do!"}
-tellraw @s {"color":"gray","text":"--------------------"}
-trigger elhc_milestones set 1
 scoreboard players set Initialized elhc_const 1

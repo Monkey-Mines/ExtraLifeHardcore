@@ -1,6 +1,3 @@
-# Menu
-execute as @a[scores={elhc_i_give_armor=1}] run tellraw @s [{"color":"aqua","italic":true,"text":"Select Armor Set: "},{"bold":true,"italic":false,"click_event":{"action":"run_command","command":"trigger elhc_i_give_armor set 2"},"color":"yellow","text":"[Leather] "},{"bold":true,"italic":false,"click_event":{"action":"run_command","command":"trigger elhc_i_give_armor set 3"},"color":"yellow","text":"[Iron] "},{"bold":true,"italic":false,"click_event":{"action":"run_command","command":"trigger elhc_i_give_armor set 4"},"color":"yellow","text":"[Diamond] "},{"bold":true,"italic":false,"click_event":{"action":"run_command","command":"trigger elhc_i_give_armor set 5"},"color":"yellow","text":"[Enchanted Netherite]"}]
-
 # Leather
 execute as @a[scores={elhc_i_give_armor=2}] run give @s leather_helmet 1
 execute as @a[scores={elhc_i_give_armor=2}] run give @s leather_chestplate 1

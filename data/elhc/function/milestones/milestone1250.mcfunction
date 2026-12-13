@@ -1,3 +1,0 @@
-scoreboard players display name .Milestone1 elhc_total [{"text":"$1250","bold":true,"color":"yellow"},{"text":" - Ominous Village Raid","color":"aqua","bold":false}]
-scoreboard players display name .Milestone2 elhc_total [{"text":"$1500","bold":true,"color":"yellow"},{"text":" - Adam Guest Stars","color":"aqua","bold":false}]
-scoreboard players display name .Milestone3 elhc_total [{"text":"$1750","bold":true,"color":"yellow"},{"text":" - Ominous Trial Chamber","color":"aqua","bold":false}]

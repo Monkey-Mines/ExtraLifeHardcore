@@ -1,3 +1,0 @@
-scoreboard players display name .Milestone1 elhc_total [{"text":"$750","bold":true,"color":"yellow"},{"text":"  - Trial Chamber","color":"aqua","bold":false}]
-scoreboard players display name .Milestone2 elhc_total [{"text":"$1000","bold":true,"color":"yellow"},{"text":" - Nether Session","color":"aqua","bold":false}]
-scoreboard players display name .Milestone3 elhc_total [{"text":"$1250","bold":true,"color":"yellow"},{"text":" - Ominous Village Raid","color":"aqua","bold":false}]

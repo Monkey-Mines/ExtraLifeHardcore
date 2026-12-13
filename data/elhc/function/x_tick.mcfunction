@@ -111,21 +111,21 @@ scoreboard players enable @a elhc_i_playersize
 # ---------------------------------------
 # ------- SWAP SIDEBAR OBJECTIVE --------
 # ---------------------------------------
-# Show Deaths
+# Show Deaths (For 15s / 300ticks)
 execute as @a[scores={elhc_show_deaths=1}] run scoreboard objectives setdisplay sidebar elhc_deathCount
 execute as @a[scores={elhc_show_deaths=1}] run scoreboard players set sidebarTimer elhc_timers 300
 execute as @a[scores={elhc_show_deaths=1}] run scoreboard players reset @s elhc_show_deaths
 execute as @a[scores={elhc_show_deaths=2}] run scoreboard players set sidebarTimer elhc_timers 0
 scoreboard players reset @a[scores={elhc_show_deaths=1..}] elhc_show_deaths
 scoreboard players enable @a elhc_show_deaths
-# Show Bank
+# Show Bank (For 15s / 300ticks)
 execute as @a[scores={elhc_show_bank=1}] run scoreboard objectives setdisplay sidebar elhc_bankedrevives
 execute as @a[scores={elhc_show_bank=1}] run scoreboard players set sidebarTimer elhc_timers 300
 execute as @a[scores={elhc_show_bank=1}] run scoreboard players reset @s elhc_show_bank
 execute as @a[scores={elhc_show_bank=2}] run scoreboard players set sidebarTimer elhc_timers 0
 scoreboard players reset @a[scores={elhc_show_bank=1..}] elhc_show_bank
 scoreboard players enable @a elhc_show_bank
-# Restore Normal Sidebar
+# Restore Normal Sidebar (For ever)
 execute if score sidebarTimer elhc_timers > #0 elhc_const run scoreboard players remove sidebarTimer elhc_timers 1
 execute if score sidebarTimer elhc_timers matches 0 run scoreboard objectives setdisplay sidebar elhc_total
 execute if score sidebarTimer elhc_timers matches 0 run scoreboard players set sidebarTimer elhc_timers -1
@@ -133,7 +133,7 @@ execute if score sidebarTimer elhc_timers matches 0 run scoreboard players set s
 # ---------------------------------------
 # ------------ MILESTONES ---------------
 # ---------------------------------------
-execute as @a[scores={elhc_milestones=1..}] at @s run function elhc:milestones/milestone_picker
+execute as @a[scores={elhc_milestones=0..}] at @s run function elhc:milestones/milestone_picker
 scoreboard players enable @a elhc_milestones
 
 # ---------------------------------------

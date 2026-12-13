@@ -63,14 +63,20 @@
     },
     {
       "label": { "text": "Show Milestones", "color": "light_purple" },
+      "tooltip": [
+        { "text": "Will change ths side scoreboard to show Milestones", "color": "white"}],
       "action": { "type": "run_command", "command": "trigger elhc_show_deaths set 2" }
     },
     {
       "label": { "text": "Show Deaths", "color": "light_purple" },
+      "tooltip": [
+        { "text": "Will change ths side scoreboard to show Player Deaths (Even if offline or dead) for 15 seconds", "color": "white"}],
       "action": { "type": "run_command", "command": "trigger elhc_show_deaths set 1" }
     },
     {
       "label": { "text": "Show Revive Bank", "color": "light_purple" },
+      "tooltip": [
+        { "text": "Will change ths side scoreboard to show the number of revives available in the bank for 15 seconds", "color": "white"}],
       "action": { "type": "run_command", "command": "trigger elhc_show_bank set 1" }
     },
     {

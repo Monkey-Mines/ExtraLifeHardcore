@@ -1,6 +1,3 @@
-# Menu
-execute as @a[scores={elhc_i_give_tools=1}] run tellraw @s [{"color":"aqua","italic":true,"text":"Select Tool Set: "},{"bold":true,"italic":false,"click_event":{"action":"run_command","command":"trigger elhc_i_give_tools set 2"},"color":"yellow","text":"[Iron] "},{"bold":true,"italic":false,"click_event":{"action":"run_command","command":"trigger elhc_i_give_tools set 3"},"color":"yellow","text":"[Diamond] "},{"bold":true,"italic":false,"click_event":{"action":"run_command","command":"trigger elhc_i_give_tools set 4"},"color":"yellow","text":"[Fortune Netherite] "},{"bold":true,"italic":false,"click_event":{"action":"run_command","command":"trigger elhc_i_give_tools set 5"},"color":"yellow","text":"[Silk Touch Netherite] "},{"bold":true,"italic":false,"click_event":{"action":"run_command","command":"trigger elhc_i_give_tools set 6"},"color":"yellow","text":"[Bow & Arrows]"}]
-
 # Iron
 execute as @a[scores={elhc_i_give_tools=2}] run give @s iron_pickaxe
 execute as @a[scores={elhc_i_give_tools=2}] run give @s iron_shovel

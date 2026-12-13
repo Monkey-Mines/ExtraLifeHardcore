@@ -47,6 +47,23 @@ scoreboard players set #60 elhc_const 60
 scoreboard players set #1200 elhc_const 1200
 scoreboard objectives add elhc_zreload trigger
 
+# ------------ MILESTONE STORAGE ------------
+data modify storage elhc:milestones list set value [ \
+  {amt: "$250",  desc: "Naked & Afraid"}, \
+  {amt: "$500",  desc: "Village Raid"}, \
+  {amt: "$750",  desc: "Trial Chamber"}, \
+  {amt: "$1000", desc: "Nether Session"}, \
+  {amt: "$1250", desc: "Ominous Village Raid"}, \
+  {amt: "$1500", desc: "Adam Guest Stars"}, \
+  {amt: "$1750", desc: "Ominous Trial Chamber"}, \
+  {amt: "$2000", desc: "Ocean Monument"}, \
+  {amt: "$2500", desc: "Wither Fight"}, \
+  {amt: "$3000", desc: "Bastion Raid"}, \
+  {amt: "$3500", desc: "Ender Dragon"}, \
+  {amt: "$4500", desc: "Warden"}, \
+  {amt: "$5000", desc: "Mystery Surprise"} \
+]
+
 # ------------ TEAM ------------
 team add elhc ELHC
 team modify elhc friendlyFire false
