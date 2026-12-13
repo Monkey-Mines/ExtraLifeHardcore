@@ -12,7 +12,7 @@
       "label": { "text": "Revive Now", "color": "green", "bold": true },
       "tooltip": [
         { "text": "Instant Revive\n", "color": "white"},
-        { "text": "Uses Banked, if available,but will revive anyway without it.\n", "color": "white" },
+        { "text": "Uses Banked, if available, but will revive anyway without it.\n", "color": "white" },
         { "text": "Honor System In Place!", "color": "gold" }
       ],
       "action": { "type": "run_command", "command": "trigger DoRevive set 2" }
@@ -23,7 +23,7 @@
     },
     {
       "label": { "text": "Give Iron", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_book_i_give_iron set 1" }
+      "action": { "type": "run_command", "command": "trigger elhc_i_give_iron set 1" }
     },
     {
       "label": { "text": "Bed Menu", "color": "aqua" },
@@ -63,23 +63,23 @@
     },
     {
       "label": { "text": "Show Milestones", "color": "light_purple" },
-      "action": { "type": "run_command", "command": "trigger elhc_book_show_deaths set 2" }
+      "action": { "type": "run_command", "command": "trigger elhc_show_deaths set 2" }
     },
     {
       "label": { "text": "Show Deaths", "color": "light_purple" },
-      "action": { "type": "run_command", "command": "trigger elhc_book_show_deaths set 1" }
+      "action": { "type": "run_command", "command": "trigger elhc_show_deaths set 1" }
     },
     {
       "label": { "text": "Show Revive Bank", "color": "light_purple" },
-      "action": { "type": "run_command", "command": "trigger elhc_book_show_bank set 1" }
+      "action": { "type": "run_command", "command": "trigger elhc_show_bank set 1" }
+    },
+    {
+      "label": { "text": "Corrections", "color": "#835432" },
+      "action": { "type": "show_dialog", "dialog": "elhc:corrections" }
     },
     {
       "label": { "text": "Set Milestones", "color": "gold" },
       "action": { "type": "show_dialog", "dialog": "elhc:milestones" }
-    },
-    {
-      "label": { "text": "Config (Op Only)", "color": "gray" },
-      "action": { "type": "show_dialog", "dialog": "elhc:config" }
     }
   ],
   "exit_action": {

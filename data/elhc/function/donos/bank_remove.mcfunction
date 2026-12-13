@@ -1,5 +1,5 @@
 # Maths
-scoreboard players operation banked elhc_bankedrevives -= @s elhc_book_bank_remove
+scoreboard players operation banked elhc_bankedrevives -= @s elhc_bank_remove
 execute if score banked elhc_bankedrevives < #0 elhc_const run scoreboard players set banked elhc_bankedrevives 0
 
 # Show the bank in the sidebar for 15s
@@ -13,4 +13,4 @@ execute unless score banked elhc_bankedrevives matches 0 as @a[tag=elhc_deadNow]
 tellraw @s {"italic":true,"color":"aqua","text":"Revive Removed"}
 
 # Reset 
-scoreboard players reset @s elhc_book_bank_remove
+scoreboard players reset @s elhc_bank_remove

@@ -6,27 +6,27 @@
     {
       "label": { "text": "Mending", "color": "dark_green" },
       "tooltip": { "text": "Low Cost Incentive", "color": "dark_green" },
-      "action": { "type": "run_command", "command": "trigger elhc_book_i_give_books set 1" }
+      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 1" }
     },
     {
       "label": { "text": "Unbreaking", "color": "dark_green" },
       "tooltip": { "text": "Low Cost Incentive", "color": "dark_green" },
-      "action": { "type": "run_command", "command": "trigger elhc_book_i_give_books set 2" }
+      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 2" }
     },
     {
       "label": { "text": "Efficiency", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_book_i_give_books set 3" }
+      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 3" }
     },
     {
       "label": { "text": "Fortune", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_book_i_give_books set 4" }
+      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 4" }
     },
     {
       "label": { "text": "Silk Touch", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_book_i_give_books set 5" }
+      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 5" }
     },
     {
       "label": { "text": "Fortune Combo", "color": "red" },
@@ -34,7 +34,7 @@
         { "text": "High Cost Incentive\n", "color": "red" },
         { "text": "Mending, Unbreaking, Efficiency, & Fortune", "color": "gray" }
       ],
-      "action": { "type": "run_command", "command": "trigger elhc_book_i_give_books set 6" }
+      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 6" }
     },
     {
       "label": { "text": "Silk Combo", "color": "red" },
@@ -42,7 +42,7 @@
         { "text": "High Cost Incentive\n", "color": "red" },
         { "text": "Mending, Unbreaking, Efficiency, & Silk Touch", "color": "gray" }
       ],
-      "action": { "type": "run_command", "command": "trigger elhc_book_i_give_books set 7" }
+      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 7" }
     }
   ],
   "exit_action": {

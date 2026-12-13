@@ -3,10 +3,10 @@
   "title": { "text": "Food Menu", "color": "aqua"},
   "columns": 2,
   "actions": [
-    { "label": { "text": "Carrot", "color": "gold"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_food set 2" } },
-    { "label": { "text": "Chicken", "color": "gold"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_food set 3" } },
-    { "label": { "text": "Porkchop", "color": "gold"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_food set 4" } },
-    { "label": { "text": "Steak", "color": "gold"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_food set 5" } }
+    { "label": { "text": "Carrot", "color": "gold"}, "action": { "type": "run_command", "command": "trigger elhc_i_give_food set 2" } },
+    { "label": { "text": "Chicken", "color": "gold"}, "action": { "type": "run_command", "command": "trigger elhc_i_give_food set 3" } },
+    { "label": { "text": "Porkchop", "color": "gold"}, "action": { "type": "run_command", "command": "trigger elhc_i_give_food set 4" } },
+    { "label": { "text": "Steak", "color": "gold"}, "action": { "type": "run_command", "command": "trigger elhc_i_give_food set 5" } }
   ],
   "exit_action": {
     "label": { "text": "← Main Menu", "color": "light_purple" },

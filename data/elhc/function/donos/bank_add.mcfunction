@@ -1,5 +1,5 @@
 # Maths
-scoreboard players operation banked elhc_bankedrevives += @s elhc_book_bank_add
+scoreboard players operation banked elhc_bankedrevives += @s elhc_bank_add
 
 # Show the bank in the sidebar for 15s
 scoreboard objectives setdisplay sidebar elhc_bankedrevives
@@ -10,7 +10,7 @@ execute unless score banked elhc_bankedrevives matches 0 as @a[tag=elhc_deadNow]
 
 # Announce It
 title @a title {"bold":true,"color":"aqua","text":"REVIVE FOR THE BANK"}
-title @a subtitle [{"color":"gold","selector":"@s"},{"color":"white","text":" got "},{"color":"green","score":{"name":"@s","objective":"elhc_book_bank_add"}},{"color":"white","text":" revive(s)"}]
+title @a subtitle [{"color":"gold","selector":"@s"},{"color":"white","text":" got "},{"color":"green","score":{"name":"@s","objective":"elhc_bank_add"}},{"color":"white","text":" revive(s)"}]
 
 # Reset 
-scoreboard players reset @s elhc_book_bank_add
+scoreboard players reset @s elhc_bank_add

@@ -6,12 +6,12 @@
     {
       "label": { "text": "Iron", "color": "dark_green" },
       "tooltip": { "text": "Low Cost Incentive", "color": "green" },
-      "action": { "type": "run_command", "command": "trigger elhc_book_i_give_tools set 2" }
+      "action": { "type": "run_command", "command": "trigger elhc_i_give_tools set 2" }
     },
     {
       "label": { "text": "Diamond", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_book_i_give_tools set 3" }
+      "action": { "type": "run_command", "command": "trigger elhc_i_give_tools set 3" }
     },
     {
       "label": { "text": "Fortune Netherite", "color": "red" },
@@ -19,7 +19,7 @@
         { "text": "High Cost Incentive\n", "color": "red" },
         { "text": "Mending, Unbreaking, Efficiency, & Fortune", "color": "gray" }
       ],
-      "action": { "type": "run_command", "command": "trigger elhc_book_i_give_tools set 4" }
+      "action": { "type": "run_command", "command": "trigger elhc_i_give_tools set 4" }
     },
     {
       "label": { "text": "Silk Netherite", "color": "red" },
@@ -27,7 +27,7 @@
         { "text": "High Cost Incentive\n", "color": "red" },
         { "text": "Mending, Unbreaking, Efficiency, & Silk Touch", "color": "gray" }
       ],
-      "action": { "type": "run_command", "command": "trigger elhc_book_i_give_tools set 5" }
+      "action": { "type": "run_command", "command": "trigger elhc_i_give_tools set 5" }
     }
   ],
   "exit_action": {

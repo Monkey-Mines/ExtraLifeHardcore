@@ -13,11 +13,11 @@
   "actions": [
     {
       "label": { "text": "Add Amount", "color": "green"},
-      "action": { "type": "dynamic/run_command", "template": "trigger elhc_book_dono_add set $(amt)" }
+      "action": { "type": "dynamic/run_command", "template": "trigger elhc_dono_add set $(amt)" }
     },
     {
       "label": { "text": "Subtract Amount", "color": "red"},
-      "action": { "type": "dynamic/run_command", "template": "trigger elhc_book_dono_remove set $(amt)" }
+      "action": { "type": "dynamic/run_command", "template": "trigger elhc_dono_remove set $(amt)" }
     }
   ],
   "exit_action": {
