@@ -24,7 +24,7 @@ attribute @s[tag=elhc_deadNow] minecraft:max_health base set 20
 
 # Offer to use a banked Revive (if available)
 execute as @a unless score banked elhc_bankedrevives matches 0 run tellraw @s [{"bold":true,"color":"green","text":"--------  "},{"bold":true,"color":"aqua","italic":false,"score":{"name":"banked","objective":"elhc_bankedrevives"}},{"bold":true,"color":"green","text":" Banked Revives Available! --------"}]
-execute as @a[tag=elhc_deadNow] unless score banked elhc_bankedrevives matches 0 run scoreboard players set @p DoRevive 1
+execute as @a[tag=elhc_deadNow] unless score banked elhc_bankedrevives matches 0 run scoreboard players set @s DoRevive 1
 
 # Reset the death trigger so this only runs once per death
 scoreboard players set @s elhc_deathTrigger 0

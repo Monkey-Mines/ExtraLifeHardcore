@@ -13,11 +13,8 @@ scoreboard objectives remove elhc_bankedrevives
    # Public
 #scoreboard objectives remove CommandBook
 scoreboard objectives remove CommandMenu
-#scoreboard objectives remove CustomDonationAdd
-#scoreboard objectives remove CustomDonationSubtract
 scoreboard objectives remove DoRevive
    #Private
-#scoreboard objectives remove elhc_bank_custom
 scoreboard objectives remove elhc_bank_add
 scoreboard objectives remove elhc_bank_remove
 scoreboard objectives remove elhc_death_add
@@ -27,8 +24,6 @@ scoreboard objectives remove elhc_dono_remove
 scoreboard objectives remove elhc_milestones
 scoreboard objectives remove elhc_show_bank
 scoreboard objectives remove elhc_show_deaths
-#scoreboard objectives remove elhc_custom_dono_add_suggest
-#scoreboard objectives remove elhc_custom_dono_remove_suggest
 # Incentive Trigger
 scoreboard objectives remove elhc_i_give_armor
 scoreboard objectives remove elhc_i_give_bed
@@ -45,7 +40,6 @@ scoreboard objectives remove elhc_timer_playerSize
 scoreboard objectives remove elhc_exit
 scoreboard objectives remove elhc_timers
 scoreboard objectives remove elhc_const
-scoreboard objectives remove elhc_ver 
 scoreboard objectives remove elhc_zreload
 
 
