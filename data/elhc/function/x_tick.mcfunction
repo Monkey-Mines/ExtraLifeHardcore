@@ -141,13 +141,23 @@ execute as @a[scores={elhc_book_milestones=1..}] at @s run function elhc:milesto
 scoreboard players enable @a elhc_book_milestones
 
 # ---------------------------------------
+# ------------ COMMAND MENU -------------
+# ---------------------------------------
+execute as @a[scores={CommandMenu=1..}] at @s run dialog show @s elhc:main_menu
+scoreboard players reset @a CommandMenu
+scoreboard players enable @a CommandMenu
+
+execute if entity @a[tag=elhc_deadNow] run data modify storage elhc:ui revive_btn set value '{"text":"Revive Now","color":"green","bold":true}'
+execute unless entity @a[tag=elhc_deadNow] run data modify storage elhc:ui revive_btn set value '{"text":"Revive Now","color":"gray","bold":false}'
+
+# ---------------------------------------
 # ------------ COMMAND BOOK -------------
 # ---------------------------------------
-execute as @a[scores={CommandBook=1..2}] at @s run function elhc:admin/command_book_give
-scoreboard players enable @a CommandBook
+#execute as @a[scores={CommandBook=1..2}] at @s run function elhc:admin/command_book_give
+#scoreboard players enable @a CommandBook
 # Book Replacer
-execute as @a if items entity @s container.* written_book[custom_data] run function elhc:admin/command_book_check
-execute as @a if items entity @s weapon.offhand written_book[custom_data] run function elhc:admin/command_book_check
+#execute as @a if items entity @s container.* written_book[custom_data] run function elhc:admin/command_book_check
+#execute as @a if items entity @s weapon.offhand written_book[custom_data] run function elhc:admin/command_book_check
 
 # Debug
 execute as @a[scores={elhc_zreload=1..}] run reload

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "Player Sizes", "color": "aqua" },
+  "columns": 1,
+  "actions": [
+    {
+      "label": { "text": "Half Size", "color": "gold" },
+      "tooltip": { "text": "Will shrink your player in half for 10 minutes" },
+      "action": { "type": "run_command", "command": "trigger elhc_book_i_playersize set 2" }
+    },
+    {
+      "label": { "text": "Double Size", "color": "gold" },
+      "tooltip": { "text": "Will grow your player to twice as big for 10 minutes" },
+      "action": { "type": "run_command", "command": "trigger elhc_book_i_playersize set 4" }
+    },
+    {
+      "label": { "text": "Reset", "color": "gray" },
+      "action": { "type": "run_command", "command": "trigger elhc_book_i_playersize set 5" }
+    }
+  ],
+  "exit_action": {
+    "label": { "text": "← Main Menu", "color": "light_purple" },
+    "action": { "type": "show_dialog", "dialog": "elhc:main_menu" }
+  }
+}

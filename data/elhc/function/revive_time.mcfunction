@@ -20,7 +20,5 @@ scoreboard players operation #sec_ones elhc_const = #sec elhc_const
 scoreboard players operation #sec_ones elhc_const %= #10 elhc_const
 
 # Display m:ss on the player's action bar
-title @s actionbar ["",{"text":"Revive in: ","color":"aqua","bold":true},{"score":{"name":"#min","objective":"elhc_const"},"color":"yellow"},{"text":":","color":"yellow"},{"score":{"name":"#sec_tens","objective":"elhc_const"},"color":"yellow"}]
-
-
-#title @s actionbar ["",{"text":"Revive in: ","color":"aqua","bold":true},{"score":{"name":"#min","objective":"Const"},"color":"yellow"},{"text":":","color":"yellow"},{"score":{"name":"#sec_tens","objective":"Const"},"color":"yellow"},{"score":{"name":"#sec_ones","objective":"Const"},"color":"yellow"}]
+#title @s actionbar ["",{"text":"Revive in: ","color":"aqua","bold":true},{"score":{"name":"#min","objective":"elhc_const"},"color":"yellow"},{"text":":","color":"yellow"},{"score":{"name":"#sec_tens","objective":"elhc_const"},"color":"yellow"}]
+title @s actionbar ["",{"text":"Revive in: ","color":"aqua","bold":true},{"score":{"name":"#min","objective":"elhc_const"},"color":"yellow"},{"text":":","color":"yellow"},{"score":{"name":"#sec_tens","objective":"elhc_const"},"color":"yellow"},{"score":{"name":"#sec_ones","objective":"elhc_const"},"color":"yellow"}]

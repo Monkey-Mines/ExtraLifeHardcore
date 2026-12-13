@@ -1,0 +1,88 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "ELHC Control Menu", "color": "aqua"},
+  "external_title": { "text": "Extra Life Hardcore", "color": "aqua", "bold": true },
+  "columns": 2,
+  "actions": [
+    {
+      "label": { "text": "Donations", "color": "green", "bold": true },
+      "action": { "type": "show_dialog", "dialog": "elhc:donations" }
+    },
+    {
+      "label": { "text": "Revive Now", "color": "green", "bold": true },
+      "tooltip": [
+        { "text": "Instant Revive\n", "color": "white"},
+        { "text": "Uses Banked, if available,but will revive anyway without it.\n", "color": "white" },
+        { "text": "Honor System In Place!", "color": "gold" }
+      ],
+      "action": { "type": "run_command", "command": "trigger DoRevive set 2" }
+    },
+    {
+      "label": { "text": "Revival Bank", "color": "gold" },
+      "action": { "type": "show_dialog", "dialog": "elhc:revival_bank" }
+    },
+    {
+      "label": { "text": "Give Iron", "color": "gold" },
+      "action": { "type": "run_command", "command": "trigger elhc_book_i_give_iron set 1" }
+    },
+    {
+      "label": { "text": "Bed Menu", "color": "aqua" },
+      "action": { "type": "show_dialog", "dialog": "elhc:bed" }
+    },
+    {
+      "label": { "text": "Food Menu", "color": "aqua" },
+      "action": { "type": "show_dialog", "dialog": "elhc:food" }
+    },
+    {
+      "label": { "text": "Armor Menu", "color": "aqua" },
+      "action": { "type": "show_dialog", "dialog": "elhc:armor" }
+    },
+    {
+      "label": { "text": "Tools Menu", "color": "aqua" },
+      "action": { "type": "show_dialog", "dialog": "elhc:tools" }
+    },
+    {
+      "label": { "text": "Player Size Menu", "color": "red" },
+      "action": { "type": "show_dialog", "dialog": "elhc:player_size" }
+    },
+    {
+      "label": { "text": "Hearts Menu", "color": "red" },
+      "action": { "type": "show_dialog", "dialog": "elhc:hearts" }
+    },
+    {
+      "label": { "text": "Books: Tools", "color": "yellow" },
+      "action": { "type": "show_dialog", "dialog": "elhc:books_tools" }
+    },
+    {
+      "label": { "text": "Books: Armor", "color": "yellow" },
+      "action": { "type": "show_dialog", "dialog": "elhc:books_armor" }
+    },
+    {
+      "label": { "text": "Books: Weapons", "color": "yellow" },
+      "action": { "type": "show_dialog", "dialog": "elhc:books_weapons" }
+    },
+    {
+      "label": { "text": "Show Milestones", "color": "light_purple" },
+      "action": { "type": "run_command", "command": "trigger elhc_book_show_deaths set 2" }
+    },
+    {
+      "label": { "text": "Show Deaths", "color": "light_purple" },
+      "action": { "type": "run_command", "command": "trigger elhc_book_show_deaths set 1" }
+    },
+    {
+      "label": { "text": "Show Revive Bank", "color": "light_purple" },
+      "action": { "type": "run_command", "command": "trigger elhc_book_show_bank set 1" }
+    },
+    {
+      "label": { "text": "Set Milestones", "color": "gold" },
+      "action": { "type": "show_dialog", "dialog": "elhc:milestones" }
+    },
+    {
+      "label": { "text": "Config (Op Only)", "color": "gray" },
+      "action": { "type": "show_dialog", "dialog": "elhc:config" }
+    }
+  ],
+  "exit_action": {
+    "label": "Close"
+  }
+}

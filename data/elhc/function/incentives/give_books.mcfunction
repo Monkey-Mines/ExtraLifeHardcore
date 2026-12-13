@@ -46,5 +46,3 @@ execute as @a[scores={elhc_book_i_give_books=34}] run give @s enchanted_book[sto
 execute as @a[scores={elhc_book_i_give_books=35}] run give @s enchanted_book[stored_enchantments={"mending":1,"unbreaking":3,"power":5}] 1
 
 scoreboard players reset @a[scores={elhc_book_i_give_books=1..}] elhc_book_i_give_books
-
-#https://www.google.com/search?q=what%27s+the+best+way+in+Minecraft+to+do+a+complicated+menu+with+19+options+in+3-9+categories%3F&sca_esv=06ee3cd583e87b35&rlz=1C1GCEA_enUS1222US1223&sxsrf=AKL5yDjXw6NIjZmsajJQff64oj_g1HyGdA%3A1796253856746&ei=oKgQa4OELeqKptQPuM25iAg&biw=1417&bih=1270&uact=5&oq=what%27s+the+best+way+in+Minecraft+to+do+a+complicated+menu+with+19+options+in+3-9+categories%3F&gs_lp=Egxnd3Mtd2l6LXNlcnAiXHdoYXQncyB0aGUgYmVzdCB3YXkgaW4gTWluZWNyYWZ0IHRvIGRvIGEgY29tcGxpY2F0ZWQgbWVudSB3aXRoIDE5IG9wdGlvbnMgaW4gMy05IGNhdGVnb3JpZXM_SMwgUKUPWLwacAJ4AZABAJgBUaAB0geqAQIxM7gBA8gBAPgBAZgCA6ACSMICChAAGEcY1gQYsAPCAgQQIRgKmAMAiAYBkAYDkgcBM6AH2x2yBwExuAdDwgcDMS4yyAcDgAgB&sclient=gws-wiz-serp

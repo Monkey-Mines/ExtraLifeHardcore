@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:multi_action",
+  "title": { "text": "Bed Menu", "color": "aqua"},
+  "columns": 4,
+  "actions": [
+    { "label": { "text": "White", "color": "white"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 3" } },
+    { "label": { "text": "LtGray", "color": "gray"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 4" } },
+    { "label": { "text": "Gray", "color": "dark_gray"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 5" } },
+    { "label": { "text": "Black", "color": "black"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 6" } },
+    { "label": { "text": "Brown", "color": "#835432"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 7" } },
+    { "label": { "text": "Red", "color": "dark_red"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 8" } },
+    { "label": { "text": "Orange", "color": "gold"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 9" } },
+    { "label": { "text": "Yellow", "color": "yellow"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 10" } },
+    { "label": { "text": "Lime", "color": "green"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 11" } },
+    { "label": { "text": "Green", "color": "dark_green"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 12" } },
+    { "label": { "text": "Cyan", "color": "dark_aqua"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 13" } },
+    { "label": { "text": "LtBlue", "color": "aqua"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 14" } },
+    { "label": { "text": "Blue", "color": "dark_blue"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 15" } },
+    { "label": { "text": "Purple", "color": "dark_purple"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 16" } },
+    { "label": { "text": "Magenta", "color": "light_purple"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 17" } },
+    { "label": { "text": "Pink", "color": "#F38BAA"}, "action": { "type": "run_command", "command": "trigger elhc_book_i_give_bed set 18" } }
+  ],
+  "exit_action": {
+    "label": { "text": "← Main Menu", "color": "light_purple" },
+    "action": { "type": "show_dialog", "dialog": "elhc:main_menu" }
+  }
+}

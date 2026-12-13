@@ -12,6 +12,7 @@ scoreboard objectives remove elhc_bankedrevives
 # ------------ TRIGGERS ------------
    # Public
 scoreboard objectives remove CommandBook
+scoreboard objectives remove CommandMenu
 scoreboard objectives remove CustomDonationAdd
 scoreboard objectives remove CustomDonationSubtract
 scoreboard objectives remove DoRevive

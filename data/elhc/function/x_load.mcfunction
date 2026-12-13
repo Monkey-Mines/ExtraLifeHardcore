@@ -11,6 +11,7 @@ scoreboard objectives add elhc_bankedrevives dummy {"text":"BANKED REVIVES","col
 # ------------ TRIGGERS ------------
    # Public
 scoreboard objectives add CommandBook trigger
+scoreboard objectives add CommandMenu trigger
 scoreboard objectives add CustomDonationAdd trigger
 scoreboard objectives add CustomDonationSubtract trigger
 scoreboard objectives add DoRevive trigger
@@ -47,6 +48,7 @@ scoreboard objectives add elhc_timers dummy
 #20 ticks=1s, 60 secs=1m, 1200 ticks=1m
 scoreboard objectives add elhc_const dummy
 scoreboard players set #0 elhc_const 0
+scoreboard players set #10 elhc_const 10
 scoreboard players set #20 elhc_const 20
 scoreboard players set #60 elhc_const 60
 scoreboard players set #1200 elhc_const 1200
