@@ -1,6 +1,6 @@
 # ------------ FIRST JOIN ------------
 execute as @a[tag=!z_elhc_firstJoin] if score Initialized z_elhc_const matches 1 run function elhc:admin/first_join
-execute as @a[scores={z_elhc_exit=1..}] if score Initialized z_elhc_const matches 1 run tellraw @s [{"bold":true,"color":"aqua","text":"Welcome back to ELHC!"}]
+execute as @a[scores={z_elhc_exit=1..}] if score Initialized z_elhc_const matches 1 run tellraw @s [{"bold":true,"color":"aqua","text":"Welcome back to"},{"bold":true,"color":"yellow","text":" ELHC!"}]
 execute as @a[scores={z_elhc_exit=1..}] run scoreboard players reset @s z_elhc_exit
 
 # ---------------------------------------

@@ -42,7 +42,7 @@ scoreboard players set #60 z_elhc_const 60
 scoreboard players set #1200 z_elhc_const 1200
 scoreboard objectives add z_elhc_zreload trigger
 
-tellraw @a {"color":"aqua","bold":true,"text":"ELHC Datapack Loaded!"}
+tellraw @a [{"text":"<ELHC> ","color":"aqua"},{"text":"ELHC Datapack Loaded!","color":"yellow" }]
 
 # ------------ INITIALIZATION CHECK ------------
 execute unless score Initialized z_elhc_const matches 1 run tellraw @a {"text":"------------------------------"}
