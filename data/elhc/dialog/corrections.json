@@ -1,13 +1,13 @@
 {
   "type": "minecraft:multi_action",
-  "title": { "text": "Corrections", "color": "aqua"},
+  "title": { "text": "Death Corrections", "color": "aqua"},
   "columns": 2,
   "actions": [
-    { "label": { "text": "Remove 1 Death", "color": "dark_green"}, "action": { "type": "run_command", "command": "trigger elhc_death_remove set 1" } },
-    { "label": { "text": "Add 1 Death", "color": "red"}, "action": { "type": "run_command", "command": "trigger elhc_death_add set 1" } }
+    { "label": { "text": "Remove 1 Death", "color": "dark_green"}, "action": { "type": "run_command", "command": "trigger z_elhc_death_remove set 1" } },
+    { "label": { "text": "Add 1 Death", "color": "red"}, "action": { "type": "run_command", "command": "trigger z_elhc_death_add set 1" } }
   ],
   "exit_action": {
-    "label": { "text": "← Main Menu", "color": "light_purple" },
+    "label": { "text": "← Back", "color": "light_purple" },
     "action": { "type": "show_dialog", "dialog": "elhc:main_menu" }
   }
 }

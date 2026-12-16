@@ -6,20 +6,20 @@
     {
       "label": { "text": "Half Size", "color": "gold" },
       "tooltip": { "text": "Will shrink your player in half for 10 minutes" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_playersize set 2" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_playersize set 2" }
     },
     {
       "label": { "text": "Double Size", "color": "gold" },
       "tooltip": { "text": "Will grow your player to twice as big for 10 minutes" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_playersize set 4" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_playersize set 4" }
     },
     {
       "label": { "text": "Reset", "color": "gray" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_playersize set 5" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_playersize set 5" }
     }
   ],
   "exit_action": {
-    "label": { "text": "← Main Menu", "color": "light_purple" },
+    "label": { "text": "← Back", "color": "light_purple" },
     "action": { "type": "show_dialog", "dialog": "elhc:main_menu" }
   }
 }

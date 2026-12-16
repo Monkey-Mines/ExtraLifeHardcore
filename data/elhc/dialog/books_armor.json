@@ -1,6 +1,6 @@
 {
   "type": "minecraft:multi_action",
-  "title": { "text": "Armor Books", "color": "aqua" },
+  "title": { "text": "Enchanted Armor Books", "color": "aqua" },
   "columns": 2,
   "actions": [
     { "label": { "text": "━━ General", "color": "blue" }, "action": { "type": "show_dialog", "dialog": "elhc:books_armor" } },
@@ -8,17 +8,17 @@
     {
       "label": { "text": "Protection", "color": "dark_green" },
       "tooltip": { "text": "Low Cost Incentive", "color": "dark_green" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 8" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 8" }
     },
     {
       "label": { "text": "Fire Protection", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 9" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 9" }
     },
     {
       "label": { "text": "Blast Protection", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 10" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 10" }
     },
     {
       "label": { "text": "Project Protect", "color": "gold" },
@@ -26,12 +26,12 @@
         { "text": "Medium Cost Incentive\n", "color": "gold" },
         { "text": "Projectile Protection", "color": "gray" }
       ],
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 11" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 11" }
     },
     {
       "label": { "text": "Thorns", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 12" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 12" }
     },
     {
       "label": { "text": "Protect Combo", "color": "red" },
@@ -39,7 +39,7 @@
         { "text": "High Cost Incentive\n", "color": "red" },
         { "text": "Mending, Unbreaking, Protection", "color": "gray" }
       ],
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 13" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 13" }
     },
 
     { "label": { "text": "━━ Helmet", "color": "blue" }, "action": { "type": "show_dialog", "dialog": "elhc:books_armor" } },
@@ -47,12 +47,12 @@
     {
       "label": { "text": "Aqua Affinity", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 14" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 14" }
     },
     {
       "label": { "text": "Respiration", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 15" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 15" }
     },
     {
       "label": { "text": "Hat Combo", "color": "red" },
@@ -60,7 +60,7 @@
         { "text": "High Cost Incentive\n", "color": "red" },
         { "text": "Mending, Unbreaking, Protection, Aqua Affinity, & Respiration", "color": "gray" }
       ],
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 16" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 16" }
     },
     { "label": { "text": " ", "color": "gray" },
       "tooltip": { "text": "Intentionally Blank", "color": "white" }, 
@@ -71,7 +71,7 @@
     {
       "label": { "text": "Swift Sneak", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 17" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 17" }
     },
     {
       "label": { "text": "Sneaky Pants", "color": "red" },
@@ -79,7 +79,7 @@
         { "text": "High Cost Incentive\n", "color": "red" },
         { "text": "Mending, Unbreaking, Fire Protection, & Swift Sneak", "color": "gray" }
       ],
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 18" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 18" }
     },
 
     { "label": { "text": "━━ Boots", "color": "blue" }, "action": { "type": "show_dialog", "dialog": "elhc:books_armor" } },
@@ -87,17 +87,17 @@
     {
       "label": { "text": "Feather Falling", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 19" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 19" }
     },
     {
       "label": { "text": "Depth Strider", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 20" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 20" }
     },
     {
       "label": { "text": "Frost Walker", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 21" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 21" }
     },
     {
       "label": { "text": "Depth Combo", "color": "red" },
@@ -105,7 +105,7 @@
         { "text": "High Cost Incentive\n", "color": "red" },
         { "text": "Mending, Unbreaking, Protection, Feather Falling, & Depth Strider", "color": "gray" }
       ],
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 22" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 22" }
     },
     {
       "label": { "text": "Frost Combo", "color": "red" },
@@ -113,11 +113,11 @@
         { "text": "High Cost Incentive\n", "color": "red" },
         { "text": "Mending, Unbreaking, Protection, Feather Falling, & Frost Walker", "color": "gray" }
       ],
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 23" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 23" }
     }
   ],
   "exit_action": {
-    "label": { "text": "← Main Menu", "color": "light_purple" },
+    "label": { "text": "← Back", "color": "light_purple" },
     "action": { "type": "show_dialog", "dialog": "elhc:main_menu" }
   }
 }

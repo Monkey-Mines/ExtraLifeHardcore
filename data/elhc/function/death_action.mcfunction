@@ -1,31 +1,28 @@
 # Increment total deaths for this player
-scoreboard players add @s elhc_deathCount 1
-tag @s add elhc_deadNow
+scoreboard players add @s z_elhc_deathCount 1
+tag @s add z_elhc_deadNow
 
 # Play sound and announce death in chat
 playsound minecraft:entity.lightning_bolt.thunder master @a ~ ~ ~ 10000 1.0
 tellraw @a [{"bold":true,"color":"red","selector":"@s"},{"bold":true,"color":"red","text":" has died!"}]
 
-# Set respawnTimer
-#scoreboard players add @s elhc_reviveTimer 100
 # Copy the death count into the timer objective
-scoreboard players operation @s elhc_reviveTimer = @s elhc_deathCount
-scoreboard players operation @s elhc_reviveTimer *= #1200 elhc_const
+scoreboard players operation @s z_elhc_reviveTimer = @s z_elhc_deathCount
+scoreboard players operation @s z_elhc_reviveTimer *= #1200 z_elhc_const
 
-# Reset Player Size
-execute as @a[tag=elhc_deadNow] run attribute @s minecraft:scale base set 1.0
-execute as @a[tag=elhc_halfSize] run tag @s remove elhc_halfSize
-execute as @a[tag=elhc_doubleSize] run tag @s remove elhc_doubleSize
-execute if entity @s[tag=elhc_halfSize] run scoreboard players reset @s elhc_timer_playerSize
-execute if entity @s[tag=elhc_doubleSize] run scoreboard players reset @s elhc_timer_playerSize
+# Reset Player Size (reset timer BEFORE removing tags)
+attribute @s minecraft:scale base set 1.0
+execute if entity @s[tag=z_elhc_halfSize] run scoreboard players reset @s z_elhc_timer_playerSize
+execute if entity @s[tag=z_elhc_doubleSize] run scoreboard players reset @s z_elhc_timer_playerSize
+tag @s remove z_elhc_halfSize
+tag @s remove z_elhc_doubleSize
 
 # Reset Player Hearts
-attribute @s[tag=elhc_deadNow] minecraft:max_health base set 20
+attribute @s minecraft:max_health base set 20
 
 # Offer to use a banked Revive (if available)
-execute as @a unless score banked elhc_bankedrevives matches 0 run tellraw @s [{"bold":true,"color":"green","text":"--------  "},{"bold":true,"color":"aqua","italic":false,"score":{"name":"banked","objective":"elhc_bankedrevives"}},{"bold":true,"color":"green","text":" Banked Revives Available! --------"}]
-execute as @a[tag=elhc_deadNow] unless score banked elhc_bankedrevives matches 0 run scoreboard players set @s DoRevive 1
+execute if score banked z_elhc_bankedrevives matches 1.. run tellraw @a [{"bold":true,"color":"green","text":"--------  "},{"bold":true,"color":"aqua","italic":false,"score":{"name":"banked","objective":"z_elhc_bankedrevives"}},{"bold":true,"color":"green","text":" Banked Revives Available! --------"}]
+execute if score banked z_elhc_bankedrevives matches 1.. run scoreboard players set @s DoRevive 1
 
 # Reset the death trigger so this only runs once per death
-scoreboard players set @s elhc_deathTrigger 0
-scoreboard players enable @a DoRevive
+scoreboard players set @s z_elhc_deathTrigger 0

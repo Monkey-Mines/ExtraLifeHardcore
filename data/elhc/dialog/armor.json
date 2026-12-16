@@ -5,24 +5,24 @@
   "actions": [
     {
       "label": { "text": "Leather", "color": "dark_green"},
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_armor set 2" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_armor set 2" }
     },
     {
       "label": { "text": "Iron", "color": "dark_aqua"},
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_armor set 3" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_armor set 3" }
     },
     {
       "label": { "text": "Diamond", "color": "gold"},
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_armor set 4" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_armor set 4" }
     },
     {
       "label": { "text": "Netherite", "color": "red"},
       "tooltip": { "text": "Enchanted Netherite Armor Set" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_armor set 5" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_armor set 5" }
     }
   ],
   "exit_action": {
-    "label": { "text": "← Main Menu", "color": "light_purple" },
+    "label": { "text": "← Back", "color": "light_purple" },
     "action": { "type": "show_dialog", "dialog": "elhc:main_menu" }
   }
 }

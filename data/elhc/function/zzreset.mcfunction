@@ -1,52 +1,43 @@
-scoreboard players reset *
 # ------------ DYING AND REVIVING ------------
-scoreboard objectives remove elhc_deathTrigger
-scoreboard objectives remove elhc_reviveTimer
-scoreboard objectives remove elhc_ghostCooldown
-
-# ------------ SIDEBAR ------------
-scoreboard objectives remove elhc_total
-scoreboard objectives remove elhc_deathCount
-scoreboard objectives remove elhc_bankedrevives
+scoreboard objectives remove z_elhc_deathTrigger
+scoreboard objectives remove z_elhc_reviveTimer
+scoreboard objectives remove z_elhc_ghostCooldown
+scoreboard objectives remove z_elhc_bankedrevives
+scoreboard objectives remove z_elhc_deathCount
 
 # ------------ TRIGGERS ------------
    # Public
-#scoreboard objectives remove CommandBook
-scoreboard objectives remove CommandMenu
 scoreboard objectives remove DoRevive
    #Private
-scoreboard objectives remove elhc_bank_add
-scoreboard objectives remove elhc_bank_remove
-scoreboard objectives remove elhc_death_add
-scoreboard objectives remove elhc_death_remove
-scoreboard objectives remove elhc_dono_add
-scoreboard objectives remove elhc_dono_remove
-scoreboard objectives remove elhc_milestones
-scoreboard objectives remove elhc_show_bank
-scoreboard objectives remove elhc_show_deaths
-# Incentive Trigger
-scoreboard objectives remove elhc_i_give_armor
-scoreboard objectives remove elhc_i_give_bed
-scoreboard objectives remove elhc_i_give_books
-scoreboard objectives remove elhc_i_give_food
-scoreboard objectives remove elhc_i_give_iron
-scoreboard objectives remove elhc_i_give_tools
-scoreboard objectives remove elhc_i_hearts
-scoreboard objectives remove elhc_hearts_tracker
-scoreboard objectives remove elhc_i_playersize
+scoreboard objectives remove z_elhc_bank_add
+scoreboard objectives remove z_elhc_bank_remove
+scoreboard objectives remove z_elhc_bank_set
+scoreboard objectives remove z_elhc_bank_show
+scoreboard objectives remove z_elhc_death_add
+scoreboard objectives remove z_elhc_death_remove
+scoreboard objectives remove z_elhc_main_menu
+# Incentive Triggers
+scoreboard objectives remove z_elhc_i_give_armor
+scoreboard objectives remove z_elhc_i_give_bed
+scoreboard objectives remove z_elhc_i_give_books
+scoreboard objectives remove z_elhc_i_give_food
+scoreboard objectives remove z_elhc_i_give_iron
+scoreboard objectives remove z_elhc_i_give_tools
+scoreboard objectives remove z_elhc_i_hearts
+scoreboard objectives remove z_elhc_hearts_tracker
+scoreboard objectives remove z_elhc_i_playersize
 
 # ------------ UTILITIES ------------
-scoreboard objectives remove elhc_timer_playerSize
-scoreboard objectives remove elhc_exit
-scoreboard objectives remove elhc_timers
-scoreboard objectives remove elhc_const
-scoreboard objectives remove elhc_zreload
+scoreboard objectives remove z_elhc_timer_playerSize
+#scoreboard objectives remove z_elhc_exit
+scoreboard objectives remove z_elhc_timers
+scoreboard objectives remove z_elhc_const
+scoreboard objectives remove z_elhc_zreload
 
 
 # ------------ Misc ------------
-tag @a remove elhc_firstJoin
-tag @a remove elhc_deadNow
-tag @a remove elhc_halfSize
-tag @a remove elhc_doubleSize
-tag @a remove elhc_possessed
-team remove elhc
+tag @a remove z_elhc_firstJoin
+tag @a remove z_elhc_deadNow
+tag @a remove z_elhc_halfSize
+tag @a remove z_elhc_doubleSize
+tag @a remove z_elhc_possessed

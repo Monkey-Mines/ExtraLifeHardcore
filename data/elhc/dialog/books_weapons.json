@@ -1,6 +1,6 @@
 {
   "type": "minecraft:multi_action",
-  "title": { "text": "Sword & Bow Books", "color": "aqua" },
+  "title": { "text": "Enchanted Sword & Bow Books", "color": "aqua" },
   "columns": 2,
   "actions": [
     { "label": { "text": "━━ Sword", "color": "blue" }, "action": { "type": "show_dialog", "dialog": "elhc:books_weapons" } },
@@ -8,27 +8,27 @@
     {
       "label": { "text": "Sharpness", "color": "dark_green" },
       "tooltip": { "text": "Low Cost Incentive", "color": "dark_green" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 24" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 24" }
     },
     {
       "label": { "text": "Fire Aspect", "color": "dark_green" },
       "tooltip": { "text": "Low Cost Incentive", "color": "dark_green" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 25" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 25" }
     },
     {
       "label": { "text": "Knockback", "color": "dark_green" },
       "tooltip": { "text": "Low Cost Incentive", "color": "dark_green" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 26" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 26" }
     },
     {
       "label": { "text": "Looting", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 27" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 27" }
     },
     {
       "label": { "text": "Sweeping Edge", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 28" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 28" }
     },
     {
       "label": { "text": "Loot Combo", "color": "red" },
@@ -36,7 +36,7 @@
         { "text": "High Cost Incentive\n", "color": "red" },
         { "text": "Mending, Unbreaking, Looting, Sharpness, & Sweeping Edge", "color": "gray" }
       ],
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 29" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 29" }
     },
 
     { "label": { "text": "━━ Bow", "color": "blue" }, "action": { "type": "show_dialog", "dialog": "elhc:books_weapons" } },
@@ -44,22 +44,22 @@
     {
       "label": { "text": "Flame", "color": "dark_green" },
       "tooltip": { "text": "Low Cost Incentive", "color": "dark_green" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 30" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 30" }
     },
     {
       "label": { "text": "Punch", "color": "dark_green" },
       "tooltip": { "text": "Low Cost Incentive", "color": "dark_green" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 31" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 31" }
     },
     {
       "label": { "text": "Infinity", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 32" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 32" }
     },
     {
       "label": { "text": "Power", "color": "gold" },
       "tooltip": { "text": "Medium Cost Incentive", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 33" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 33" }
     },
     {
       "label": { "text": "Infinity Combo", "color": "red" },
@@ -67,7 +67,7 @@
         { "text": "High Cost Incentive\n", "color": "red" },
         { "text": "Infinity, Unbreaking, & Power", "color": "gray" }
       ],
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 34" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 34" }
     },
     {
       "label": { "text": "Mending Combo", "color": "red" },
@@ -75,11 +75,11 @@
         { "text": "High Cost Incentive\n", "color": "red" },
         { "text": "Mending, Unbreaking, & Power", "color": "gray" }
       ],
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_books set 35" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_books set 35" }
     }
   ],
   "exit_action": {
-    "label": { "text": "← Main Menu", "color": "light_purple" },
+    "label": { "text": "← Back", "color": "light_purple" },
     "action": { "type": "show_dialog", "dialog": "elhc:main_menu" }
   }
 }

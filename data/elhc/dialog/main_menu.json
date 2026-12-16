@@ -5,25 +5,8 @@
   "columns": 2,
   "actions": [
     {
-      "label": { "text": "Donations", "color": "green", "bold": true },
-      "action": { "type": "show_dialog", "dialog": "elhc:donations" }
-    },
-    {
-      "label": { "text": "Revive Now", "color": "green", "bold": true },
-      "tooltip": [
-        { "text": "Instant Revive\n", "color": "white"},
-        { "text": "Uses Banked, if available, but will revive anyway without it.\n", "color": "white" },
-        { "text": "Honor System In Place!", "color": "gold" }
-      ],
-      "action": { "type": "run_command", "command": "trigger DoRevive set 2" }
-    },
-    {
-      "label": { "text": "Revival Bank", "color": "gold" },
-      "action": { "type": "show_dialog", "dialog": "elhc:revival_bank" }
-    },
-    {
       "label": { "text": "Give Iron", "color": "gold" },
-      "action": { "type": "run_command", "command": "trigger elhc_i_give_iron set 1" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_iron set 1" }
     },
     {
       "label": { "text": "Bed Menu", "color": "aqua" },
@@ -62,33 +45,25 @@
       "action": { "type": "show_dialog", "dialog": "elhc:books_weapons" }
     },
     {
-      "label": { "text": "Show Milestones", "color": "light_purple" },
-      "tooltip": [
-        { "text": "Will change ths side scoreboard to show Milestones", "color": "white"}],
-      "action": { "type": "run_command", "command": "trigger elhc_show_deaths set 2" }
+      "label": { "text": "Revival Bank", "color": "light_purple", "bold": true },
+      "action": { "type": "run_command", "command": "trigger z_elhc_bank_show set 1" }
     },
     {
-      "label": { "text": "Show Deaths", "color": "light_purple" },
+      "label": { "text": "Revive Now", "color": "light_purple", "bold": true },
       "tooltip": [
-        { "text": "Will change ths side scoreboard to show Player Deaths (Even if offline or dead) for 15 seconds", "color": "white"}],
-      "action": { "type": "run_command", "command": "trigger elhc_show_deaths set 1" }
+        { "text": "Instant Revive\n", "color": "white"},
+        { "text": "Uses Banked, if available, but will revive anyway without it.\n", "color": "white" },
+        { "text": "Honor System In Place!", "color": "gold" }
+      ],
+      "action": { "type": "run_command", "command": "trigger DoRevive set 2" }
     },
     {
-      "label": { "text": "Show Revive Bank", "color": "light_purple" },
-      "tooltip": [
-        { "text": "Will change ths side scoreboard to show the number of revives available in the bank for 15 seconds", "color": "white"}],
-      "action": { "type": "run_command", "command": "trigger elhc_show_bank set 1" }
-    },
-    {
-      "label": { "text": "Corrections", "color": "#835432" },
+      "label": { "text": "Death Corrections", "color": "#835432", "bold": true },
       "action": { "type": "show_dialog", "dialog": "elhc:corrections" }
-    },
-    {
-      "label": { "text": "Set Milestones", "color": "gold" },
-      "action": { "type": "show_dialog", "dialog": "elhc:milestones" }
     }
   ],
   "exit_action": {
-    "label": "Close"
+    "label": { "text": "← Main Menu", "color": "light_purple" },
+    "action": { "type": "show_dialog", "dialog": "mmt:main_menu" }
   }
 }
