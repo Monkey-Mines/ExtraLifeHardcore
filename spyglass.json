@@ -1,7 +1,11 @@
 {
   "env": {
+    "gameVersion": "26.4.1",
     "dependencies": [
-      "../ELMMT-ELHC"
+      "@vanilla-datapack",
+      "@vanilla-resourcepack",
+      "@vanilla-mcdoc",
+      "../MCT"
     ]
   }
 }
