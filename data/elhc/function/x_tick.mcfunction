@@ -1,6 +1,6 @@
 # ------------ FIRST JOIN ------------
 execute as @a[tag=!z_elhc_firstJoin] if score Initialized z_elhc_const matches 1 run function elhc:admin/first_join
-execute as @a[scores={z_elhc_exit=1..}] if score Initialized z_elhc_const matches 1 run tellraw @s [{"bold":true,"color":"aqua","text":"Welcome back to"},{"bold":true,"color":"yellow","text":" ELHC!"}]
+execute as @a[scores={z_elhc_exit=1..}] if score Initialized z_elhc_const matches 1 run tellraw @s [{"text":"<ELHC> ","color":"aqua"},{"text":"Welcome back to ","color":"white"},{"text":"ELHC!","color":"yellow"}]
 execute as @a[scores={z_elhc_exit=1..}] run scoreboard players reset @s z_elhc_exit
 
 # ---------------------------------------
@@ -31,11 +31,12 @@ execute as @a[tag=z_elhc_deadNow,scores={z_elhc_reviveTimer=-1}] run title @s ac
 # Fix Deaths
    # Add
 execute as @a[scores={z_elhc_death_add=1..}] run scoreboard players operation @s z_elhc_deathCount += @s z_elhc_death_add
-############# INSERT TELLRAW HERE!
+execute as @a[scores={z_elhc_death_add=1..}] run tellraw @s [{"text":"<ELHC> ","color":"aqua"},{"text":"Death added. Your total is now ","color":"white"},{"score":{"name":"@s","objective":"z_elhc_deathCount"},"color":"red","bold":true}]
 execute as @a[scores={z_elhc_death_add=1..}] run scoreboard players reset @s z_elhc_death_add
    # Remove
 execute as @a[scores={z_elhc_death_remove=1..}] run scoreboard players operation @s z_elhc_deathCount -= @s z_elhc_death_remove
-############# INSERT TELLRAW HERE!
+execute as @a[scores={z_elhc_death_remove=1..}] if score @s z_elhc_deathCount < #0 z_elhc_const run scoreboard players set @s z_elhc_deathCount 0
+execute as @a[scores={z_elhc_death_remove=1..}] run tellraw @s [{"text":"<ELHC> ","color":"aqua"},{"text":"Death removed. Your total is now ","color":"white"},{"score":{"name":"@s","objective":"z_elhc_deathCount"},"color":"green","bold":true}]
 execute as @a[scores={z_elhc_death_remove=1..}] run scoreboard players reset @s z_elhc_death_remove
 scoreboard players enable @a z_elhc_death_add
 scoreboard players enable @a z_elhc_death_remove
@@ -44,7 +45,7 @@ scoreboard players enable @a z_elhc_death_remove
 # ----------- REVIVE TRIGGER ------------
 # ---------------------------------------
 # If Player runs the revive trigger, execute the revive function
-execute as @a[scores={DoRevive=1}] run tellraw @s [{"color":"aqua","italic":true,"text":"Get somewhere safe and: "},{"bold":true,"click_event":{"action":"run_command","command":"/trigger DoRevive set 2"},"color":"yellow","italic":false,"text":"[Click here to revive]"}]
+execute as @a[scores={DoRevive=1}] run tellraw @s [{"text":"<ELHC> ","color":"aqua"},{"text":"Get somewhere safe and: ","color":"white"},{"text":"[Click here to revive]","color":"yellow","bold":true,"click_event":{"action":"run_command","command":"/trigger DoRevive set 2"}}]
 execute as @a[scores={DoRevive=2}] run function elhc:revive_player
 scoreboard players reset @a DoRevive
 scoreboard players enable @a[tag=z_elhc_deadNow] DoRevive
@@ -58,6 +59,10 @@ scoreboard players enable @a z_elhc_bank_add
    # Remove
 execute as @a[scores={z_elhc_bank_remove=1..}] run function elhc:bank_remove
 scoreboard players enable @a z_elhc_bank_remove
+   # Set
+execute as @a[scores={z_elhc_bank_set=0..}] run function elhc:bank_set
+scoreboard players set @a z_elhc_bank_set -1
+scoreboard players enable @a z_elhc_bank_set
    # Show
 execute as @a[scores={z_elhc_bank_show=1..}] run function elhc:bank/open_dialog
 scoreboard players reset @a[scores={z_elhc_bank_show=1..}] z_elhc_bank_show
@@ -86,13 +91,16 @@ scoreboard players enable @a z_elhc_i_give_iron
 execute as @a[scores={z_elhc_i_give_tools=1..}] run function elhc:incentives/give_tools
 scoreboard players enable @a z_elhc_i_give_tools
 # Hearts
-execute as @a[scores={z_elhc_i_hearts=1..}] run function elhc:incentives/hearts
+execute as @a[scores={z_elhc_i_hearts=1..}] run function elhc:incentives/hearts/hearts
 scoreboard players enable @a z_elhc_i_hearts
+execute as @a[scores={z_elhc_i_hearts_show=1..}] run function elhc:incentives/hearts/open_dialog
+scoreboard players reset @a[scores={z_elhc_i_hearts_show=1..}] z_elhc_i_hearts_show
+scoreboard players enable @a z_elhc_i_hearts_show
 # Player Size
 execute as @a[scores={z_elhc_i_playersize=1..}] run function elhc:incentives/playersize_set
    # Player Size Timer
 execute as @a[scores={z_elhc_timer_playerSize=1..}] run scoreboard players remove @s z_elhc_timer_playerSize 1
-execute as @a[scores={z_elhc_timer_playerSize=300}] run tellraw @s [{"color":"red","italic":false,"bold":true,"text":"WARNING - "},{"color":"aqua","italic":true,"text":"Size resets in 15 seconds!!"},{"color":"red","italic":false,"bold":true,"text":" - WARNING"}]
+execute as @a[scores={z_elhc_timer_playerSize=300}] run tellraw @s [{"text":"<ELHC> ","color":"red"},{"text":"Size resets in 15 seconds!","color":"white"}]
 execute as @a[scores={z_elhc_timer_playerSize=0}] run function elhc:incentives/playersize_reset
 scoreboard players enable @a z_elhc_i_playersize
 
@@ -102,11 +110,3 @@ scoreboard players enable @a z_elhc_i_playersize
 execute as @a[scores={z_elhc_main_menu=1..}] at @s run dialog show @s elhc:main_menu
 scoreboard players reset @a z_elhc_main_menu
 scoreboard players enable @a z_elhc_main_menu
-
-execute if entity @a[tag=z_elhc_deadNow] run data modify storage elhc:ui revive_btn set value '{"text":"Revive Now","color":"green","bold":true}'
-execute unless entity @a[tag=z_elhc_deadNow] run data modify storage elhc:ui revive_btn set value '{"text":"Revive Now","color":"gray","bold":false}'
-
-# Debug
-execute as @a[scores={z_elhc_zreload=1..}] run reload
-scoreboard players reset @a z_elhc_zreload
-scoreboard players enable @a z_elhc_zreload

@@ -28,6 +28,11 @@
         { "text": "Mending, Unbreaking, Efficiency, & Silk Touch", "color": "gray" }
       ],
       "action": { "type": "run_command", "command": "trigger z_elhc_i_give_tools set 5" }
+    },
+    {
+      "label": { "text": "Bow & Arrows", "color": "dark_green"},
+      "tooltip": { "text": "Bow and 128 Arrows" },
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_give_tools set 6" }
     }
   ],
   "exit_action": {

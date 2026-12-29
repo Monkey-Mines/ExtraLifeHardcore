@@ -30,7 +30,7 @@
     },
     {
       "label": { "text": "Hearts Menu", "color": "red" },
-      "action": { "type": "show_dialog", "dialog": "elhc:hearts" }
+      "action": { "type": "run_command", "command": "trigger z_elhc_i_hearts_show set 1" }
     },
     {
       "label": { "text": "Books: Tools", "color": "yellow" },
@@ -64,6 +64,6 @@
   ],
   "exit_action": {
     "label": { "text": "← Main Menu", "color": "light_purple" },
-    "action": { "type": "show_dialog", "dialog": "mmt:main_menu" }
+    "action": { "type": "run_command", "command": "trigger MCT set 1" }
   }
 }

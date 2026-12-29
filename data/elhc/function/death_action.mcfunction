@@ -3,8 +3,8 @@ scoreboard players add @s z_elhc_deathCount 1
 tag @s add z_elhc_deadNow
 
 # Play sound and announce death in chat
-playsound minecraft:entity.lightning_bolt.thunder master @a ~ ~ ~ 10000 1.0
-tellraw @a [{"bold":true,"color":"red","selector":"@s"},{"bold":true,"color":"red","text":" has died!"}]
+execute as @a at @s run playsound minecraft:entity.lightning_bolt.thunder master @s ~ ~ ~ 1 1.0
+tellraw @a [{"text":"<ELHC> ","color":"red"},{"selector":"@s","color":"red","bold":true},{"text":" has died!","color":"red","bold":true}]
 
 # Copy the death count into the timer objective
 scoreboard players operation @s z_elhc_reviveTimer = @s z_elhc_deathCount
@@ -21,7 +21,7 @@ tag @s remove z_elhc_doubleSize
 attribute @s minecraft:max_health base set 20
 
 # Offer to use a banked Revive (if available)
-execute if score banked z_elhc_bankedrevives matches 1.. run tellraw @a [{"bold":true,"color":"green","text":"--------  "},{"bold":true,"color":"aqua","italic":false,"score":{"name":"banked","objective":"z_elhc_bankedrevives"}},{"bold":true,"color":"green","text":" Banked Revives Available! --------"}]
+execute if score banked z_elhc_bankedrevives matches 1.. run tellraw @a [{"text":"<ELHC> ","color":"aqua"},{"score":{"name":"banked","objective":"z_elhc_bankedrevives"},"color":"green","bold":true},{"text":" Banked Revives Available!","color":"white"}]
 execute if score banked z_elhc_bankedrevives matches 1.. run scoreboard players set @s DoRevive 1
 
 # Reset the death trigger so this only runs once per death

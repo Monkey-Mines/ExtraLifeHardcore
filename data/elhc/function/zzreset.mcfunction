@@ -24,18 +24,19 @@ scoreboard objectives remove z_elhc_i_give_food
 scoreboard objectives remove z_elhc_i_give_iron
 scoreboard objectives remove z_elhc_i_give_tools
 scoreboard objectives remove z_elhc_i_hearts
-scoreboard objectives remove z_elhc_hearts_tracker
+scoreboard objectives remove z_elhc_i_hearts_show
 scoreboard objectives remove z_elhc_i_playersize
 
 # ------------ UTILITIES ------------
 scoreboard objectives remove z_elhc_timer_playerSize
 #scoreboard objectives remove z_elhc_exit
-scoreboard objectives remove z_elhc_timers
 scoreboard objectives remove z_elhc_const
-scoreboard objectives remove z_elhc_zreload
 
 
 # ------------ Misc ------------
+effect clear @a[tag=z_elhc_doubleSize] jump_boost
+execute as @a run attribute @s minecraft:scale base set 1.0
+execute as @a run attribute @s minecraft:max_health base set 20
 tag @a remove z_elhc_firstJoin
 tag @a remove z_elhc_deadNow
 tag @a remove z_elhc_halfSize

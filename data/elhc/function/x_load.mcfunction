@@ -26,13 +26,12 @@ scoreboard objectives add z_elhc_i_give_food trigger
 scoreboard objectives add z_elhc_i_give_iron trigger
 scoreboard objectives add z_elhc_i_give_tools trigger
 scoreboard objectives add z_elhc_i_hearts trigger
-scoreboard objectives add z_elhc_hearts_tracker dummy
+scoreboard objectives add z_elhc_i_hearts_show trigger
 scoreboard objectives add z_elhc_i_playersize trigger
 
 # ------------ UTILITIES ------------
 scoreboard objectives add z_elhc_exit minecraft.custom:minecraft.leave_game
 scoreboard objectives add z_elhc_timer_playerSize dummy
-scoreboard objectives add z_elhc_timers dummy
 #20 ticks=1s, 60 secs=1m, 1200 ticks=1m
 scoreboard objectives add z_elhc_const dummy
 scoreboard players set #0 z_elhc_const 0
@@ -40,11 +39,10 @@ scoreboard players set #10 z_elhc_const 10
 scoreboard players set #20 z_elhc_const 20
 scoreboard players set #60 z_elhc_const 60
 scoreboard players set #1200 z_elhc_const 1200
-scoreboard objectives add z_elhc_zreload trigger
 
-tellraw @a [{"text":"<ELHC> ","color":"aqua"},{"text":"ELHC Datapack Loaded!","color":"yellow" }]
+tellraw @a [{"text":"<ELHC> ","color":"green"},{"text":"ELHC Datapack Loaded!","color":"white"}]
 
 # ------------ INITIALIZATION CHECK ------------
 execute unless score Initialized z_elhc_const matches 1 run tellraw @a {"text":"------------------------------"}
-execute unless score Initialized z_elhc_const matches 1 run tellraw @a [{"color":"yellow","italic":true,"text":"Would you like to run the initialization now? "},{"color":"red","italic":true,"text":"(OP Required)"}]
-execute unless score Initialized z_elhc_const matches 1 run tellraw @a {"bold":true,"click_event":{"action":"run_command","command":"function elhc:admin/initialize"},"color":"green","text":"[INITIALIZE]"}
+execute unless score Initialized z_elhc_const matches 1 run tellraw @a [{"text":"<ELHC> ","color":"green"},{"text":"Would you like to run the initialization now? ","color":"white"},{"text":"(OP Required)","color":"red"}]
+execute unless score Initialized z_elhc_const matches 1 run tellraw @a [{"text":"<ELHC> ","color":"green"},{"text":"[INITIALIZE]","color":"yellow","bold":true,"click_event":{"action":"run_command","command":"function elhc:admin/initialize"}}]

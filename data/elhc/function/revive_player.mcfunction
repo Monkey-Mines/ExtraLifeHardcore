@@ -2,16 +2,18 @@
 gamemode survival @s
 
 # Play sound and announce revive in chat
-playsound minecraft:block.beacon.activate master @a ~ ~ ~ 10000 1.0
-tellraw @a [{"bold":true,"color":"yellow","selector":"@s"},{"bold":true,"color":"green","text":" has returned to us!"}]
+execute as @a at @s run playsound minecraft:block.beacon.activate master @a ~ ~ ~ 1 1.0
+tellraw @a [{"text":"<ELHC> ","color":"aqua"},{"selector":"@s","color":"white","bold":true},{"text":" has returned to us!","color":"green","bold":true}]
 
-# Remove Banked (if there are any)
-execute if score @s z_elhc_reviveTimer matches 1.. if score banked z_elhc_bankedrevives matches 1.. run scoreboard players remove banked z_elhc_bankedrevives 1
-execute unless score @s z_elhc_reviveTimer matches 1.. unless score banked z_elhc_bankedrevives matches 1.. run say No Banked Revives were used.
+# Use a banked revive if the timer is still running and there is one
+scoreboard players set #usedBank z_elhc_const 0
+execute if score @s z_elhc_reviveTimer matches 1.. if score banked z_elhc_bankedrevives matches 1.. run scoreboard players set #usedBank z_elhc_const 1
+execute if score #usedBank z_elhc_const matches 1 run scoreboard players remove banked z_elhc_bankedrevives 1
+execute if score #usedBank z_elhc_const matches 0 run tellraw @a [{"text":"<ELHC> ","color":"aqua"},{"text":"No Banked Revives were used.","color":"white"}]
 
 # Announce remaining banked (or none)
-execute unless score banked z_elhc_bankedrevives matches 0 run tellraw @a [{"color":"aqua","italic":true,"text":"Banked Revives: "},{"bold":true,"color":"green","italic":false,"score":{"name":"banked","objective":"z_elhc_bankedrevives"}}]
-execute if score banked z_elhc_bankedrevives matches 0 run tellraw @a [{"color":"aqua","italic":true,"text":"Banked Revives Remaining: "},{"bold":true,"color":"red","italic":false,"score":{"name":"banked","objective":"z_elhc_bankedrevives"}}]
+execute unless score banked z_elhc_bankedrevives matches 0 run tellraw @a [{"text":"<ELHC> ","color":"aqua"},{"text":"Banked Revives: ","color":"white"},{"score":{"name":"banked","objective":"z_elhc_bankedrevives"},"color":"green","bold":true}]
+execute if score banked z_elhc_bankedrevives matches 0 run tellraw @a [{"text":"<ELHC> ","color":"aqua"},{"text":"Banked Revives Remaining: ","color":"white"},{"score":{"name":"banked","objective":"z_elhc_bankedrevives"},"color":"red","bold":true}]
 
 # Cleanup
 tag @s remove z_elhc_deadNow

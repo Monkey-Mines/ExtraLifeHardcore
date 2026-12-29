@@ -1,2 +1,2 @@
 tag @s add z_elhc_firstJoin
-scoreboard players set @s z_elhc_hearts_tracker 10
+scoreboard players add @s z_elhc_deathCount 0
