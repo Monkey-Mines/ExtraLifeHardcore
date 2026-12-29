@@ -5,10 +5,12 @@ tag @s add z_elhc_deadNow
 # Play sound and announce death in chat
 execute as @a at @s run playsound minecraft:entity.lightning_bolt.thunder master @s ~ ~ ~ 1 1.0
 tellraw @a [{"text":"<ELHC> ","color":"red"},{"selector":"@s","color":"red","bold":true},{"text":" has died!","color":"red","bold":true}]
+tellraw @s [{"text":"<ELHC> ","color":"red"},{"text":"Your total deaths: ","color":"white"},{"score":{"name":"@s","objective":"z_elhc_deathCount"},"color":"red","bold":true}]
 
 # Copy the death count into the timer objective
 scoreboard players operation @s z_elhc_reviveTimer = @s z_elhc_deathCount
 scoreboard players operation @s z_elhc_reviveTimer *= #1200 z_elhc_const
+scoreboard players operation @s z_elhc_reviveTimer *= #reviveMins z_elhc_const
 
 # Reset Player Size (reset timer BEFORE removing tags)
 attribute @s minecraft:scale base set 1.0

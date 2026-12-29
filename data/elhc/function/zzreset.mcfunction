@@ -16,6 +16,9 @@ scoreboard objectives remove z_elhc_bank_show
 scoreboard objectives remove z_elhc_death_add
 scoreboard objectives remove z_elhc_death_remove
 scoreboard objectives remove z_elhc_main_menu
+scoreboard objectives remove z_elhc_config
+scoreboard objectives remove z_elhc_set_revive
+scoreboard objectives remove z_elhc_set_size
 # Incentive Triggers
 scoreboard objectives remove z_elhc_i_give_armor
 scoreboard objectives remove z_elhc_i_give_bed

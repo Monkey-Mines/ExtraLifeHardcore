@@ -1,0 +1,2 @@
+scoreboard players operation #reviveMins z_elhc_const = @s z_elhc_set_revive
+tellraw @a [{"text":"<ELHC> ","color":"aqua"},{"text":"Revive minutes per death: ","color":"white"},{"score":{"name":"#reviveMins","objective":"z_elhc_const"},"color":"green","bold":true}]

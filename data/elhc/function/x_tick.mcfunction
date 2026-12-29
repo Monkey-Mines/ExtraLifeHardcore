@@ -110,3 +110,23 @@ scoreboard players enable @a z_elhc_i_playersize
 execute as @a[scores={z_elhc_main_menu=1..}] at @s run dialog show @s elhc:main_menu
 scoreboard players reset @a z_elhc_main_menu
 scoreboard players enable @a z_elhc_main_menu
+
+# ---------------------------------------
+# ------------- CONFIG MENU -------------
+# ---------------------------------------
+   # Admin Config (1 = Open, 2 = PvP On, 3 = PvP Off)
+execute as @a[tag=z_elhc_admin,scores={z_elhc_config=1}] run dialog show @s elhc:config
+execute as @a[tag=z_elhc_admin,scores={z_elhc_config=2}] run function elhc:admin/pvp_on
+execute as @a[tag=z_elhc_admin,scores={z_elhc_config=3}] run function elhc:admin/pvp_off
+execute as @a[tag=z_elhc_admin,scores={z_elhc_config=4}] run function elhc:admin/timers_open
+execute as @a[tag=!z_elhc_admin,scores={z_elhc_config=1..}] run tellraw @s [{"text":"<ELHC> ","color":"red"},{"text":"You need admin access for that. Ask an OP to add your name in the config menu!","color":"white"}]
+scoreboard players reset @a z_elhc_config
+scoreboard players enable @a z_elhc_config
+   # Timer Settings
+execute as @a[tag=z_elhc_admin,scores={z_elhc_set_revive=1..10}] run function elhc:admin/set_revive
+scoreboard players reset @a z_elhc_set_revive
+scoreboard players enable @a z_elhc_set_revive
+  # Player Size Timer Settings
+execute as @a[tag=z_elhc_admin,scores={z_elhc_set_size=1..60}] run function elhc:admin/set_size
+scoreboard players reset @a z_elhc_set_size
+scoreboard players enable @a z_elhc_set_size

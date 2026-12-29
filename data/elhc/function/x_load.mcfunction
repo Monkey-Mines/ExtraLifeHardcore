@@ -17,6 +17,9 @@ scoreboard objectives add z_elhc_bank_show trigger
 scoreboard objectives add z_elhc_death_add trigger
 scoreboard objectives add z_elhc_death_remove trigger
 scoreboard objectives add z_elhc_main_menu trigger
+scoreboard objectives add z_elhc_config trigger
+scoreboard objectives add z_elhc_set_revive trigger
+scoreboard objectives add z_elhc_set_size trigger
 
 # Incentive Triggers
 scoreboard objectives add z_elhc_i_give_armor trigger
@@ -39,6 +42,10 @@ scoreboard players set #10 z_elhc_const 10
 scoreboard players set #20 z_elhc_const 20
 scoreboard players set #60 z_elhc_const 60
 scoreboard players set #1200 z_elhc_const 1200
+
+# Settings (only set if missing, so /reload keeps your choices)
+execute unless score #reviveMins z_elhc_const matches 1.. run scoreboard players set #reviveMins z_elhc_const 1
+execute unless score #sizeMins z_elhc_const matches 1.. run scoreboard players set #sizeMins z_elhc_const 10
 
 tellraw @a [{"text":"<ELHC> ","color":"green"},{"text":"ELHC Datapack Loaded!","color":"white"}]
 

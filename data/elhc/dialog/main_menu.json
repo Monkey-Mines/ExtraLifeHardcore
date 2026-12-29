@@ -60,6 +60,10 @@
     {
       "label": { "text": "Death Corrections", "color": "#835432", "bold": true },
       "action": { "type": "show_dialog", "dialog": "elhc:corrections" }
+    },
+    {
+      "label": { "text": "Admin Configs (OP)", "color": "gray" },
+      "action": { "type": "run_command", "command": "trigger z_elhc_config set 1" }
     }
   ],
   "exit_action": {

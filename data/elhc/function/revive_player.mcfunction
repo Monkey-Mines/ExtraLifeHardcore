@@ -2,7 +2,7 @@
 gamemode survival @s
 
 # Play sound and announce revive in chat
-execute as @a at @s run playsound minecraft:block.beacon.activate master @a ~ ~ ~ 1 1.0
+execute as @a at @s run playsound minecraft:block.beacon.activate master @s ~ ~ ~ 1 1.0
 tellraw @a [{"text":"<ELHC> ","color":"aqua"},{"selector":"@s","color":"white","bold":true},{"text":" has returned to us!","color":"green","bold":true}]
 
 # Use a banked revive if the timer is still running and there is one

@@ -5,12 +5,12 @@
   "actions": [
     {
       "label": { "text": "Half Size", "color": "gold" },
-      "tooltip": { "text": "Will shrink your player in half for 10 minutes" },
+      "tooltip": { "text": "Will shrink your player in half for some time\n(Default: 10 minutes, but ask an admin if they changed it)" },
       "action": { "type": "run_command", "command": "trigger z_elhc_i_playersize set 2" }
     },
     {
       "label": { "text": "Double Size", "color": "gold" },
-      "tooltip": { "text": "Will grow your player to twice as big for 10 minutes" },
+      "tooltip": { "text": "Will grow your player to twice as big for some time\n(Default: 10 minutes, but ask an admin if they changed it)" },
       "action": { "type": "run_command", "command": "trigger z_elhc_i_playersize set 4" }
     },
     {
