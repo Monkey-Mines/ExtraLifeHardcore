@@ -3,7 +3,7 @@
   "title": { "text": "Admin Configs", "color": "aqua" },
   "columns": 2,
   "inputs": [
-    { "type": "minecraft:text", "key": "name", "label": { "text": "Player Name (for access)" }, "max_length": 16 }
+    { "type": "minecraft:text", "key": "name", "label": { "text": "Player Name for access to this menu (Case Sensitive)" }, "max_length": 16 }
   ],
   "actions": [
     {
