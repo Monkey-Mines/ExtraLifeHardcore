@@ -1,6 +1,7 @@
 # ------------ DYING AND REVIVING ------------
 scoreboard objectives remove z_elhc_deathTrigger
 scoreboard objectives remove z_elhc_reviveTimer
+scoreboard objectives remove z_elhc_lastSeen
 scoreboard objectives remove z_elhc_ghostCooldown
 scoreboard objectives remove z_elhc_bankedrevives
 scoreboard objectives remove z_elhc_deathCount

@@ -1,2 +1,2 @@
 scoreboard players operation #sizeMins z_elhc_const = @s z_elhc_set_size
-tellraw @a [{"text":"<ELHC> ","color":"aqua"},{"text":"Player size change time: ","color":"white"},{"score":{"name":"#sizeMins","objective":"z_elhc_const"},"color":"green","bold":true}]
+tellraw @a[tag=z_elhc_admin] [{"text":"<ELHC> ","color":"aqua"},{"text":"Player size change time: ","color":"white"},{"score":{"name":"#sizeMins","objective":"z_elhc_const"},"color":"green","bold":true}]

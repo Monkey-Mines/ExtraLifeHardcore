@@ -1,6 +1,7 @@
 # ------------ DYING AND REVIVING ------------
 scoreboard objectives add z_elhc_deathTrigger deathCount
 scoreboard objectives add z_elhc_reviveTimer dummy
+scoreboard objectives add z_elhc_lastSeen dummy
 scoreboard objectives add z_elhc_ghostCooldown dummy
 scoreboard objectives add z_elhc_bankedrevives dummy
 scoreboard objectives add z_elhc_deathCount dummy
@@ -46,6 +47,7 @@ scoreboard players set #1200 z_elhc_const 1200
 # Settings (only set if missing, so /reload keeps your choices)
 execute unless score #reviveMins z_elhc_const matches 1.. run scoreboard players set #reviveMins z_elhc_const 1
 execute unless score #sizeMins z_elhc_const matches 1.. run scoreboard players set #sizeMins z_elhc_const 10
+execute unless score #reviveOffline z_elhc_const matches 0..1 run scoreboard players set #reviveOffline z_elhc_const 1
 
 tellraw @a [{"text":"<ELHC> ","color":"green"},{"text":"ELHC Datapack Loaded!","color":"white"}]
 

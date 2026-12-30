@@ -1,0 +1,2 @@
+scoreboard players set #reviveOffline z_elhc_const 1
+tellraw @a[tag=z_elhc_admin] [{"text":"<ELHC> ","color":"aqua"},{"text":"Revive timers now count down ","color":"white"},{"text":"even while offline","color":"green","bold":true}]

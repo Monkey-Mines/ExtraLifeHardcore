@@ -1,7 +1,11 @@
 # ------------ FIRST JOIN ------------
 execute as @a[tag=!z_elhc_firstJoin] if score Initialized z_elhc_const matches 1 run function elhc:admin/first_join
 execute as @a[scores={z_elhc_exit=1..}] if score Initialized z_elhc_const matches 1 run tellraw @s [{"text":"<ELHC> ","color":"aqua"},{"text":"Welcome back to ","color":"white"},{"text":"ELHC!","color":"yellow"}]
+execute as @a[tag=z_elhc_deadNow,scores={z_elhc_exit=1..}] run function elhc:revive_rejoin
 execute as @a[scores={z_elhc_exit=1..}] run scoreboard players reset @s z_elhc_exit
+# Offline clock: count up, then stamp everyone online
+scoreboard players add #clock z_elhc_const 1
+scoreboard players operation @a z_elhc_lastSeen = #clock z_elhc_const
 
 # ---------------------------------------
 # ------------ DEATH ACTIONS ------------
@@ -119,6 +123,8 @@ execute as @a[tag=z_elhc_admin,scores={z_elhc_config=1}] run dialog show @s elhc
 execute as @a[tag=z_elhc_admin,scores={z_elhc_config=2}] run function elhc:admin/pvp_on
 execute as @a[tag=z_elhc_admin,scores={z_elhc_config=3}] run function elhc:admin/pvp_off
 execute as @a[tag=z_elhc_admin,scores={z_elhc_config=4}] run function elhc:admin/timers_open
+execute as @a[tag=z_elhc_admin,scores={z_elhc_config=5}] run function elhc:admin/revive_offline
+execute as @a[tag=z_elhc_admin,scores={z_elhc_config=6}] run function elhc:admin/revive_online
 execute as @a[tag=!z_elhc_admin,scores={z_elhc_config=1..}] run tellraw @s [{"text":"<ELHC> ","color":"red"},{"text":"You need admin access for that. Ask an OP to add your name in the config menu!","color":"white"}]
 scoreboard players reset @a z_elhc_config
 scoreboard players enable @a z_elhc_config

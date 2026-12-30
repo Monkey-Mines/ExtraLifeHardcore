@@ -23,6 +23,16 @@
       "action": { "type": "run_command", "command": "trigger z_elhc_config set 3" }
     },
     {
+      "label": { "text": "Revive Offline", "color": "white" },
+      "tooltip": { "text": "This will make the revive timer continue even when \"dead\" players log off. (Default)", "color": "white" },
+      "action": { "type": "run_command", "command": "trigger z_elhc_config set 5" }
+    },
+    {
+      "label": { "text": "Revive Online Only", "color": "white" },
+      "tooltip": { "text": "This will make the revive timer stop running if \"dead\" players log off.", "color": "white" },
+      "action": { "type": "run_command", "command": "trigger z_elhc_config set 6" }
+    },
+    {
       "label": { "text": "Set Timers", "color": "aqua" },
       "action": { "type": "run_command", "command": "trigger z_elhc_config set 4" }
     }
