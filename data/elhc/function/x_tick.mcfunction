@@ -136,3 +136,10 @@ scoreboard players enable @a z_elhc_set_revive
 execute as @a[tag=z_elhc_admin,scores={z_elhc_set_size=1..60}] run function elhc:admin/set_size
 scoreboard players reset @a z_elhc_set_size
 scoreboard players enable @a z_elhc_set_size
+
+# ---------------------------------------
+# ------------- CONFIG MENU -------------
+# ---------------------------------------
+execute as @a[tag=z_elhc_admin,scores={DoStartELHC=1..}] run function elhc:admin/start
+scoreboard players reset @a DoStartELHC
+scoreboard players enable @a[tag=z_elhc_admin] DoStartELHC

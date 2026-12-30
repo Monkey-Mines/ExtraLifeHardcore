@@ -9,7 +9,7 @@ scoreboard objectives add z_elhc_deathCount dummy
 # ------------ TRIGGERS ------------
    # Public
 scoreboard objectives add DoRevive trigger
-#scoreboard objectives add CurrentBank trigger
+scoreboard objectives add DoStartELHC trigger
    #Private
 scoreboard objectives add z_elhc_bank_add trigger
 scoreboard objectives add z_elhc_bank_remove trigger

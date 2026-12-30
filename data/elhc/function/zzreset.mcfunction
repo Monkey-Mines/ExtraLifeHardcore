@@ -9,6 +9,7 @@ scoreboard objectives remove z_elhc_deathCount
 # ------------ TRIGGERS ------------
    # Public
 scoreboard objectives remove DoRevive
+scoreboard objectives remove DoStartELHC
    #Private
 scoreboard objectives remove z_elhc_bank_add
 scoreboard objectives remove z_elhc_bank_remove
